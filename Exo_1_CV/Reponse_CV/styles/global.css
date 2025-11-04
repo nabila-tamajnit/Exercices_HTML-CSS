@@ -1,0 +1,250 @@
+:root {
+    /* --nom : "valeur"; */
+    --bleu-tres-fonce : rgb(9, 63, 63);
+    --bleu-clair : rgb(190, 215, 214);
+    --jaune : #FDB62F;
+}
+
+* {
+    /* Pour enlever tous les margin et padding de tous éléments et pour indiquer que dans leur taille, on doit prendre en compte le padding et la bordure */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* Style par défaut pour tous les éléments de la page */
+    font-family: "Suse";
+    color : var(--bleu-tres-fonce);
+}
+
+/* ------------ Général ----------- */
+h3 {
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    font-family: "Nerko One";
+    font-size: 1.75rem;
+}
+strong {
+    font-weight: normal;
+}
+
+main {
+    position: relative;
+}
+#flower1 {
+    position: fixed;
+    top : 25%;
+    left : 5%;
+    z-index: -1;
+}
+#flower2 {
+    width: 100px;
+    height: 100px;
+    position: fixed;
+    top : 20%;
+    left : 20%;
+    z-index: -1;
+
+}
+#flower3 {
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    top : 80%;
+    left : 5%;
+    z-index: -1;
+}
+#flower4 {
+    width: 50px;
+    height: 50px;
+    position: fixed;
+    top : 20%;
+    right : 25%;
+    z-index: -1;
+}
+#flower5 {
+    position: fixed;
+    top : 40%;
+    right : 5%;
+    z-index: -1;
+}
+/* ------------ Fin Général ----------- */
+
+
+/* ------------- Header ------------- */
+header {
+    padding: 1rem 0;
+    background-color: var(--bleu-clair);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    position: sticky;
+    top : 0;
+    z-index: 30;
+}
+header img {
+    height: 50px;
+    margin-left: 20%;
+}
+header div, header nav, header ul {
+    display: inline;
+}
+header li {
+    display: inline;
+}
+header nav {
+    margin-left: 40%;
+    position: absolute;
+    top : 35%;
+}
+header li a {
+    margin-left: 3rem;
+    font-size: 1.25rem;
+    text-decoration: none;
+    color :var(--bleu-tres-fonce);
+}
+header li a:hover {
+    color : var(--jaune);
+}
+/* ------------- Fin Header ------------- */
+
+/* ------------- Présentation ------------- */
+
+#presentation {
+    margin: 0 20%;
+    padding: 2rem;
+}
+
+.presentation-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: auto;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+}
+
+.presentation-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h1 {
+    font-family: "Nerko One";
+    font-size: 2rem;
+    text-align: center;
+    margin: 1rem 0;
+    color :var(--jaune);
+    text-transform: uppercase;
+}
+h2 {
+    font-family: "Nerko One";
+    font-size: 1.75rem;
+    text-align: center;
+    margin-bottom: 1rem;
+
+}
+
+/* ------------ Fin présentation ----------- */
+
+/* ------------ Experience ----------- */
+#experiences {
+    margin: 0 20%;
+    background-color: var(--bleu-clair);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+}
+#experiences ul {
+    margin-left: 1rem;
+    list-style: none;
+}
+#experiences li {
+    margin: 0.5rem 0;
+}
+#experiences span {
+    color : var(--jaune);
+    font-weight: bold;
+}
+
+/* ------------ Fin Experience ----------- */
+
+/* ------------ Formations ----------- */
+#formations {
+    margin: 0 20%;
+    padding: 2rem;
+}
+#formations h3 {
+    color: var(--jaune);
+}
+#formations ul {
+    list-style: none;
+    margin-left: 1rem;
+}
+#formations span {
+    font-weight: bold;
+}
+#formations a {
+    color : var(--jaune);
+}
+#formations a:hover {
+    color : var(--bleu-tres-fonce);
+}
+/* ------------ Fin Formations ----------- */
+
+/* ------------ Compétences ----------- */
+#competences {
+    margin: 0 20%;
+    background-color: var(--bleu-clair);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+}
+#competences h4 {
+    color : var(--jaune);
+    font-weight: bold;
+}
+#competences ul {
+    margin-left: 1.5rem;
+}
+/* ------------ Fin Compétences ----------- */
+
+/* ------------ Musique ----------- */
+#musique {
+    margin: 0 20%;
+    padding: 2rem;
+}
+#musique h3 {
+    color :var(--jaune);
+}
+#musique iframe {
+    height: 200px;
+    
+}
+/* ------------ Fin Musique ----------- */
+
+/* ------------ Footer ----------- */
+footer {
+    background-color:  var(--bleu-clair) ;
+    padding: 1rem 20%;
+}
+footer p, footer div {
+    display: inline;
+}
+.reseaux {
+    margin-left: 70%;
+}
+.reseaux img {
+    width: 20px;
+}
+.reseaux a {
+    text-decoration: none;
+    margin-left: 0.75rem;
+}
+.reseaux a:hover img {
+    filter: invert(91%) sepia(17%) saturate(5785%) hue-rotate(333deg) brightness(101%) contrast(98%);
+}
+
+/* ------------ Fin Footer ----------- */
+

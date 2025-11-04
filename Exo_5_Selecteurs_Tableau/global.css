@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+section {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ------------ TABLEAU ------------ */
+
+table {
+    text-align: center;
+    border-collapse: collapse;
+}
+
+caption {
+    font-size: 36px;
+    font-weight: 500;
+    text-align: start;
+    padding-bottom: 20px;
+}
+
+/* ---- STYLE INTERIEUR DU TABLEAU ---- */
+
+th:not(:first-child) {
+    background-color: rgb(100, 91, 151);
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 600;
+    /* height: 5rem; */
+}
+
+th:first-child {
+    border: none;
+    /* width: 7rem;
+    height: 5rem; */
+}
+
+th,
+td {
+    border: 2px solid black;
+    padding: 1.5rem 2rem;
+    /* width: 15rem;
+    height: 7rem; */
+}
+
+td {
+    font-size: 1rem;
+}
+
+td:first-child {
+    font-size: 2rem;
+    /* width: 7rem; */
+}
+
+tr:nth-child(even) {
+    background-color: rgba(174, 166, 219, 0.806);
+}
+
+tr:nth-child(even) td:first-child {
+    background-color: rgb(100, 91, 151);
+    color: white;
+}
+
+tr:nth-child(odd) td:first-child {
+    background-color: rgb(234, 233, 243);
+}
+
+td:empty {
+  background: linear-gradient(45deg, #EAE9F3 12.5%, #fff 12.5%, #fff 37.5%, #EAE9F3 37.5%, #EAE9F3 62.5%, #fff 62.5%, #fff 87.5%, #EAE9F3 87.5%);
+  background-size: 100px 100px;
+  background-position: 50px 50px;
+}
+
+/* -------- BUTTON --------- */
+
+button {
+    background-color: rgb(234, 233, 243);
+    padding: 10px;
+    border-radius: 13px;
+    font-size: 16px;
+}
+
+button:first-child {
+    margin-right: 10px;
+}
+
+button:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+button:active {
+    opacity: 0.8;
+}
+
+tbody td:nth-child(4):empty ~ td button:first-child,
+tbody td:nth-child(5):empty ~ td button:last-child {
+    visibility: hidden;
+}
+

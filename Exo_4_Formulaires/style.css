@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    height: 100vh;
+    display: flex;
+}
+
+h2 {
+    font-size: 1.7em;
+    padding: 20px 0;
+}
+
+/*-- Partie Choix --*/
+
+.choix {
+    background-color: #077775ff;
+    color: whitesmoke;
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.choix-form {
+    height: 30vh;
+    width: 75%;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.choix-form a {
+    text-decoration: none;
+    color: whitesmoke;
+    border: 1px solid;
+    border-radius: 25px;
+    padding: 10px 30px;
+}
+
+@media screen and (max-width: 1150px) {
+    .choix {
+        display: none;
+    }
+    
+}
+
+
+/*-- Partie Formulaire --*/
+
+.formulaire {
+    background-color: #F5F5F5ff;
+    color: #077775ff;
+    width: 65%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+@media screen and (max-width: 1150px) {
+    .formulaire {
+        width: 100%;
+        background-color: #077775ff;
+    }
+}
+
+.form {
+    background-color: #F5F5F5ff;
+    height: 80vh;
+    width: 45%;
+    padding: 0 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media screen and (max-width: 1150px) {
+    .form {
+        width: 80%;
+        height: 95vh;
+        padding: 10px;
+    }
+}
+
+.form .lien-form a {
+    padding: 5px;
+}
+
+.form .lien-form, .form p {
+    padding: 15px;
+}
+
+.form .contenu-form {
+    height: 55%;
+    width: 100%;
+    display: flex;
+}
+.contenu-form form {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+.contenu-form form label {
+    margin-top: 20px;
+    padding-bottom: 5px;
+}
+
+.contenu-form form label:first-of-type {
+    margin-top: 0;
+}
+
+.contenu-form form input {
+    border: none;
+    border-radius: 3px;
+    padding: 5px;
+}
+
+.contenu-form form .btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.contenu-form form .btn input {
+    background-color: #077775ff;
+    color: whitesmoke;
+    border: 1px solid;
+    border-radius: 25px;
+    padding: 15px 30px;
+
+}
+
+.contenu-form form .raccourcis {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.contenu-form form .raccourcis a {
+    color: #077775ff;
+}
+
+@media screen and (min-width: 1150px) {
+    .contenu-form form .raccourcis {
+        display: none;
+    }
+}

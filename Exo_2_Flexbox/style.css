@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media screen and (max-width: 1260px) {
+    
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+}
+
+header {
+    width: 100%;
+    height: 5%;
+    padding-left: 5rem;
+    padding-right: 5rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    width: 30%;
+}
+
+header nav {
+    width: 70%;
+    height: 100%;
+
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+header nav ul {
+    display: inline;
+}
+
+header nav ul li {
+    display: inline;
+}
+
+header nav ul li a {
+    background-color: rgba(230, 217, 208, 0.401);
+    text-decoration: none;
+    margin: 2rem;
+    padding: 0.3rem 2rem;
+    color: #524238ff;
+}
+
+main {
+    height: 100%;
+}
+
+.presentation {
+    background-image: url(./images/font-boulangerie.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 20vh;
+    padding: 0 8rem;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: end;
+}
+
+.presentation .contenu-presentation {
+    height: 100%;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.presentation .contenu-presentation .nom {
+    height: 40%;
+    color: rgb(33, 27, 23);
+    font-family: roboto;
+    font-size: xx-large;
+
+    display: flex;
+    align-items: center;
+}
+
+.presentation .contenu-presentation .slogan {
+    height: 30%;
+
+    color: rgb(33, 27, 23);
+    font-size: large;
+    font-family: roboto;
+    font-weight: 500;    
+}
+
+.presentation .contenu-presentation .liens {
+    height: 30%;
+    width: 80%;
+
+    display: flex;
+    justify-content:first baseline;
+    align-items: center;
+}
+
+.presentation .contenu-presentation .liens a {
+    background-color: rgba(245, 245, 245, 0.462);
+    padding: 0.3rem 1rem;
+    margin: 1rem 1rem 1rem 0rem;
+    text-decoration: none;
+    color: rgb(33, 27, 23);;
+    font-family: roboto;
+}
+
+
+.pains {
+    background-color: rgba(230, 217, 208, 0.5);
+    height: 80%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pains .contenu-pains {
+    margin: 2rem;
+    width: 80%;
+    height: 95%;
+    
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+
+}
+
+.pains .contenu-pains .affiche-pain {
+    background-color: #D5C2B3ff;
+    margin: 2rem;
+    width: 25%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.pains .contenu-pains .affiche-pain .photo-pain {
+    /* gerer la taille de la div pour la photo */
+    background-color: aqua;
+    width: 100%;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+}
+
+.pains .contenu-pains .affiche-pain .photo-pain img {
+/* gerer la place que prend la photo dans la div */    
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* positionnement de la photo */
+}
+
+.pains .contenu-pains .affiche-pain .nom-pain {
+    height: 15%;
+    width: 90%;
+    margin: 0.8rem;
+    border-bottom: 2px solid #524238ff;
+
+
+
+    text-align: center;
+
+
+}
+
+.pains .contenu-pains .affiche-pain .description {
+    height: 20%;
+    width: 90%;
+
+}
+
+.pains .contenu-pains .affiche-pain .prix {
+    height: 15%;
+    width: 90%;
+    font-weight: 600;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.pains .contenu-pains .affiche-pain .commander {
+    height: 15%;
+    width: 90%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.pains .contenu-pains .affiche-pain .commander button {
+    background-color: rgba(245, 245, 245, 0.462);
+    border: none;
+    padding: 0.5rem 0.9rem;
+    font-family: roboto;
+    color: #524238ff;
+
+}
+
+h2 {
+    font-family: roboto;
+    color: #524238ff;
+}
+
+.affiche-pain p {
+    font-family: roboto;
+    color: #524238ff;
+}
+
+footer {
+    height: 5%;
+    padding: 0 8rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+footer .reseaux {
+    width: 10%;
+
+    display: flex;
+    justify-content: space-evenly;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oh My Dog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./Style/style.css">
+    <link rel="stylesheet" href="./Style/contact.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="./images/pattes.png" alt="Logo">
+            <span>Oh My Dog</span>
+        </div>
+        <div class="nav-link">
+            <ul>
+                <li><a href="./index.html" class="linknav">Accueil</a></li>
+                <li><a href="./a-propos.html" class="linknav">À propos</a></li>
+                <li><a href="./nous-contacter.html" class="linkcontact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="contactez-nous">
+        <div class="formulaire">
+            <h3>Contactez-nous</h3>
+                <form name="contactez-nous" method="post" action="">
+                    <input id="nomprenom" name="name" type="text" placeholder="Votre nom et prénom :" required>
+                    <input id="mail" name="mail" type="email" placeholder="Votre adresse mail :" required>
+                    <input id="tel" name="tel" type="tel" placeholder="Votre numéro de téléphone :" required>
+
+                    <p>Vous vivez en :</p>
+                    <div class="logement">
+                        <div class="appartement">
+                            <input id="appartement" name="logement" type="radio" value="appartement">
+                            <label for="appartement">appartement</label>
+                        </div>
+
+                        <div class="maison">
+                            <input id="maison" name="logement" type="radio" value="maison">
+                            <label for="maison">maison</label>
+                        </div>
+
+                        <div class="yourte">
+                            <input id="yourte" name="logement" type="radio" value="yourte">
+                            <label for="yourte">yourte</label>
+                        </div>
+                    </div>
+
+                    <label for="nomchien">Je veux adopter :</label>
+                        <select name="nomchien" id="nomchien">
+                            <optgroup>
+                                <option value="jet">Jet</option>
+                                <option value="Looping">Looping</option>
+                                <option value="Anita">Anita</option>
+                                <option value="Taylor">Taylor</option>
+                                <option value="Choupette">Choupette</option>
+                                <option value="Peggy">Peggy</option>
+                            </optgroup>
+                        </select>
+                        
+                    <label for="commentaire">Votre commentaire :</label>
+                    <textarea name="commentaire" id="commentaire" rows="3" cols="100"></textarea>
+
+                    <div class="accord">
+                        <input id="accord" name="accord" type="checkbox">
+                        <label for="accord"> Je jure que je vais prendre soin du potichien </label>
+                    </div>
+
+                    <div class="envoyer">
+                        <button type="submit">Envoyer</button>
+                    </div>
+
+                </form>
+        </div>
+
+        <div class="image-formulaire">
+            <img src="./images/chien-contact.png" alt="photo chien">
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <p>&copy; Oh My Dog - 2024 - Tous droits réservés</p>
+        <p><a href="">Conditions d'adoption</a> | <a href="">Conditions générales</a></p>
+    </footer>    
+</body>

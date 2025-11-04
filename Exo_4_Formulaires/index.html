@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./style.css">
+
+    <title>Bienvenue !</title>
+</head>
+
+<body>
+    <main>
+        <section class="choix">
+            <div class="choix-form">
+                <h2>Bienvenue !</h2>
+                <p>Nous sommes ravis de faire votre connaissance. Veuillez créer votre compte.</p>
+                <a href="./connexion.html">SE CONNECTER</a>
+            </div>
+        </section>
+
+        <section class="formulaire">
+            <div class="form">
+                <h2>Créer votre compte</h2>
+                <div class="lien-form">
+                    <a href=""><img src="./Images/facebook.png" alt="Icône Facebook"></a>
+                    <a href=""><img src="./Images/google.png" alt="Icône Google"></a>
+                    <a href=""><img src="./Images/linkedin.png" alt="Icône Linkedin"></a>
+                </div>
+                <p>Ou remplissez notre formulaire :</p>
+                <div class="contenu-form">
+                    <form name="newcompte" method="post" action="">
+                        <label for="nom">Nom</label>
+                        <input id="nom" name="Name" type="text" placeholder="Dupont" required>
+                        <label for="prenom">Prénom</label>
+                        <input id="prenom" name="firstName" type="text" placeholder="Jean" required>
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="exemple@atorm.de" required>
+                        <label for="password">Mot de passe</label>
+                        <input id="password" name="password" type="password" placeholder="gTh8975&" required>
+                        <div class="btn">
+                            <input type="submit" value="CRÉER VOTRE COMPTE">
+                        </div>
+                        <div class="raccourcis">
+                            <a href="./connexion.html">Déjà un compte ?</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>
